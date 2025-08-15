@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dijalalin Coffee - Kopi Segar dari Jalan</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <h1>Dijalalin Coffee</h1>
+      <p>Kopi Segar, Harga Terjangkau</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#order">Pesan</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Selamat Datang di Dijalalin Coffee</h2>
+      <p>Nikmati kopi dan minuman segar dengan harga terjangkau, langsung dari jalan!</p>
+      <button onclick="document.getElementById('menu').scrollIntoView({behavior: 'smooth'})">Lihat Menu</button>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu">
+    <h2>Menu Minuman</h2>
+    <div class="menu-container">
+      <!-- Susu Murni -->
+      <div class="category">
+        <h3>Susu Murni</h3>
+        <ul>
+          <li>Original - Rp 8.000</li>
+          <li>Jahe - Rp 10.000</li>
+          <li>Coklat - Rp 10.000</li>
+          <li>Strawberry - Rp 10.000</li>
+          <li>Melon - Rp 10.000</li>
+          <li>Taro - Rp 10.000</li>
+        </ul>
+      </div>
+
+      <!-- Teh -->
+      <div class="category">
+        <h3>Teh</h3>
+        <ul>
+          <li>Thai Tea - Rp 10.000</li>
+          <li>Green Tea - Rp 10.000</li>
+          <li>Iced Tea - Rp 12.000</li>
+          <li>Teh Telor - Rp 15.000</li>
+          <li>Teh Susu - Rp 8.000</li>
+        </ul>
+      </div>
+
+      <!-- Kopi -->
+      <div class="category">
+        <h3>Kopi</h3>
+        <ul>
+          <li>KopSus Jalan Jalan - Rp 15.000</li>
+          <li>Coffe Latte - Rp 19.000</li>
+          <li>MusangKing Latte - Rp 17.000</li>
+          <li>Brown Sugar Coffee - Rp 16.000</li>
+          <li>Vietnam Drip - Rp 14.000</li>
+          <li>V60 - Rp 15.000</li>
+          <li>Americano - Rp 13.000</li>
+          <li>Dalgona - Rp 10.000</li>
+          <li>Espresso - Rp 9.000</li>
+        </ul>
+      </div>
+
+      <!-- Rasa Tambahan -->
+      <div class="category">
+        <h3>Rasa Tambahan</h3>
+        <ul>
+          <li>Red Velvet - Rp 10.000</li>
+          <li>Vanilla - Rp 11.000</li>
+          <li>Matcha - Rp 11.000</li>
+          <li>Coffee - Rp 13.000</li>
+          <li>Hazelnut - Rp 13.000</li>
+          <li>Almond - Rp 13.000</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Section -->
+  <section id="order" class="order">
+    <h2>Pesan Sekarang</h2>
+    <form id="orderForm">
+      <textarea 
+        placeholder="Contoh: 1x Dalgona, 2x KopSus Jalan Jalan"
+        rows="4" 
+        required
+      ></textarea>
+      <button type="submit">Kirim Pesanan ke WA</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Kontak Kami</h2>
+    <div class="contact-info">
+      <p>📱 WA: <strong>0812 1047 3413</strong></p>
+      <p>📍 Lokasi: Jalan Jalan, Kota Kita</p>
+      <p>📸 Instagram: <a href="https://instagram.com/dijalalin.coffe">@dijalalin.coffe</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Dijalalin Coffee. Semua hak dilindungi.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
